@@ -9,9 +9,9 @@ const page = () => {
   <div className="pt-6 md:p-8 text-center md:text-left space-y-4">
     <blockquote>
       <p className="text-lg font-medium">
-        "Tailwind CSS is the only framework that I&apos;ve seen scale
+        &quot;Tailwind CSS is the only framework that I&apos;ve seen scale
         on large teams. It&apos;s easy to customize, adapts to any design,
-        and the build size is tiny."
+        and the build size is tiny.&quot;
       </p>
     </blockquote>
     <figcaption className="font-medium">
